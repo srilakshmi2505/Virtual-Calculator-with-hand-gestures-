@@ -2,9 +2,12 @@
 
 A touchless, real-time **Virtual Calculator** controlled using hand gestures captured via a webcam. Built with **OpenCV**, **cvzone**, and **MediaPipe**, this project tracks hand landmarks to let users hover over and "click" on-screen calculator buttons using a simple finger pinch gesture.
 
-![Project Demo]
-<!-- Note: Replace 'assets/demo.png' with the actual path to your screenshot in the repository -->
+### 🎓 Presented at University Expo
+
 <img width="1600" height="900" alt="WhatsApp Image 2026-12-12 at 12 59 22 PM" src="https://github.com/user-attachments/assets/f902acc8-f6af-42e6-8bc3-af0c36fbbfdb" />
+
+### 💻 Working Demo
+
 <img width="1080" height="741" alt="WhatsApp Image 2026-12-12 at 1 04 47 PM" src="https://github.com/user-attachments/assets/7ec1b993-f0c3-44f5-8e12-ce9031750efe" />
 
 ---
@@ -37,13 +40,27 @@ A touchless, real-time **Virtual Calculator** controlled using hand gestures cap
 
 
 ## 📦 Install Dependencies
+
 Run the following commands:
+
+```bash
 pip install opencv-python
 pip install cvzone
 pip install mediapipe
 pip install pyttsx3
+```
+
+## 🚀 Usage
+
+1. Run the main Python script (update the filename if yours is different):
+   ```bash
+   python calculator.py
+   ```
+2. Point your **index finger** at any on-screen button and pinch your **index finger and thumb** together to click.
+3. Press `q` on your keyboard to exit.
 
 ---
+
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome! Feel free to fork the repository and submit a pull request.
